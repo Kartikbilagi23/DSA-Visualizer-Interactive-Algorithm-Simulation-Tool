@@ -1,16 +1,98 @@
-# React + Vite
+# DSA Visualizer – Interactive Algorithm Simulation Tool
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack interactive DSA Visualizer built to help students and developers understand Data Structures and Algorithms through real-time animations and step-by-step visual explanations.
 
-Currently, two official plugins are available:
+This project includes visualizations for:
+- Graph algorithms (BFS, DFS, Dijkstra, Cycle Detection)
+- Tree operations (BST, traversal, insertion/deletion)
+- Array algorithms
+- Adjacency list & edge list visualization
+- State-by-state execution flow
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### **Frontend**
+- React.js
+- TailwindCSS / CSS
+- Custom components for graph and tree drawing
 
-## Expanding the ESLint configuration
+### **Backend**
+- Node.js + Express
+- Algorithm execution endpoints
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### **Other**
+- DSU (Disjoint Set Union)
+- Graph utilities
+- Dynamic state-sharing system
+
+---
+
+## ✨ Features
+
+- 🔍 **Step-by-step algorithm execution**
+- 🔄 **Real-time animation of nodes & edges**
+- 🎨 **Clean, minimal, and intuitive UI**
+- 📊 **Graph visualizer with weighted edges**
+- 🌳 **Tree builder and BST operations**
+- ⚡ **Fast backend execution for algorithm logic**
+- 📦 **Modular code structure**
+
+---
+
+---
+
+## 🧩 How it Works
+
+1. User enters graph / array / tree data  
+2. Backend runs the selected algorithm  
+3. State updates are streamed back to the UI  
+4. Frontend animates each step visually  
+5. User can watch the algorithm flow  
+
+---
+
+▶️ Run Frontend
+cd frontend
+npm install
+npm start
+
+---
+
+▶️ Run Backend
+cd backend
+node server.js
+
+---
+
+🖼️ Preview (Insert Screenshots)
+![App Screenshot](screenshot1.png)
+
+---
+
+💡 Future Improvements
+
+More algorithm support (Bellman-Ford, Floyd-Warshall)
+
+Tree + graph drag-and-drop builder
+
+Export algorithm steps as JSON
+
+Dark/Light mode
+
+Performance improvements for large graphs
+
+---
+
+## 🛠️ Installation
+
+### Clone the project
+```bash
+git clone https://github.com/YOUR-USERNAME/dsa-visualizer.git
+cd dsa-visualizer
+
+
+
+## 📁 Folder Structure
+

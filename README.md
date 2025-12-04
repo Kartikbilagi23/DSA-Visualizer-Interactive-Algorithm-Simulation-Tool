@@ -66,7 +66,7 @@ node server.js
 
 ---
 
-🖼️ Preview (Insert Screenshots)
+🖼️ Preview (Screenshots)
 ![App Screenshot](screenshot1.png)
 
 ---
